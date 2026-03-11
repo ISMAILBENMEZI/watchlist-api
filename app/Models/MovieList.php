@@ -18,6 +18,6 @@ class MovieList extends Model
 
     public function movies()
     {
-        return $this->belongsToMany(Movie::class);
+        return $this->belongsToMany(Movie::class, 'list_movie');
     }
 }
